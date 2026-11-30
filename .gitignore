@@ -1,0 +1,8 @@
+*.bin
+*.sqfs
+*.img
+*.zip
+*dump*
+keys*
+_scratch/
+.env
